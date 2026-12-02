@@ -2,6 +2,19 @@
 
 HireFlow is a document intelligence workspace for both sides of a hiring decision. Recruiters compare a job description with a batch of candidate CVs and inspect each ranking. Applicants check and tailor their own resume against a supplied job description, review each proposed edit, and export the version they approve. HireFlow does not publish or search for jobs.
 
+<p><img src="Screenshots/01-home-hero.png" alt="HireFlow's document-focused home page" width="100%"></p>
+
+**Stack:** React · TypeScript · FastAPI · SQLite · React Three Fiber · Motion
+
+[Quick start](#run-the-new-web-application) · [Workspaces](#workspaces) · [Architecture](#interface-and-architecture) · [Tests](#checks) · [Screenshot gallery](Screenshots)
+
+<details>
+<summary>See candidate ranking and its score breakdown</summary>
+
+![Recruiter shortlist with skill evidence and explainable score factors](Screenshots/13-recruiter-ranking.png)
+
+</details>
+
 ## Run the new web application
 
 Use Python 3.12 and Node.js 22 or newer. From the repository root:
